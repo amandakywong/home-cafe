@@ -49,7 +49,7 @@ const StatusIndicator = ({ status }) => {
         initial={{ opacity: 0, y: 10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.1 }}
-        className={`text-2xl font-bold mb-2 ${
+        className={`text-2xl font-dmserif  mb-2 ${
           isDone ? 'text-green-600' : 'text-cafe-brown'
         }`}
       >
@@ -63,8 +63,8 @@ const StatusIndicator = ({ status }) => {
         className="text-gray-600"
       >
         {isDone
-          ? 'Your order is ready!'
-          : 'We\'re preparing your order...'}
+          ? 'Your coffee is ready!'
+          : 'preparing your coffee...'}
       </motion.p>
     </div>
   );

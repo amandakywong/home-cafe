@@ -19,7 +19,7 @@ const OrderSummary = () => {
 
   return (
     <div className="card">
-      <h2 className="text-xl font-bold mb-4 text-gray-800">Order Summary</h2>
+      <h2 className="text-xl font-dmserif font-bold mb-4 text-gray-800">Order Summary</h2>
       <div className="space-y-3">
         {selectedItems.map(({ item, quantity, milk }) => (
           <>

@@ -8,12 +8,12 @@ const MenuItem = ({ item }) => {
 
   // Check if this item is selected
   const selectedItem = selectedItems.find(
-    (selected) => selected.item.id === item.id
+    (selected) => selected.item.id === item.id,
   );
   const isSelected = !!selectedItem;
   const quantity = selectedItem?.quantity || 0;
   const selectedMilk = selectedItem?.milk || null;
-  
+
   // Handle toggling items or milk
   const handleToggle = (type, milkType) => {
     if (type === "item") {
@@ -40,6 +40,11 @@ const MenuItem = ({ item }) => {
         isSelected ? "ring-2 ring-cafe-brown" : ""
       }`}
       onClick={() => handleToggle("item")}
+      style={{
+        backgroundImage: "url('./img/cardback.png')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
     >
       <div className="flex gap-4">
         <div className="flex-shrink-0">
@@ -56,7 +61,7 @@ const MenuItem = ({ item }) => {
         <div className="flex-1 min-w-0">
           <div className="flex items-start justify-between gap-2">
             <div className="flex-1">
-              <h3 className="font-semibold text-lg text-gray-800">
+              <h3 className="font-dmserif text-lg text-gray-800">
                 {item.name}
               </h3>
               <p className="text-sm text-gray-600 mt-1">{item.description}</p>
@@ -90,7 +95,9 @@ const MenuItem = ({ item }) => {
                         checked={selectedMilk === "fullCream"}
                         onChange={() => handleToggle("milk", "fullCream")}
                       />
-                      <span className="text-sm text-gray-600">Full cream milk</span>
+                      <span className="text-sm text-gray-600">
+                        Full cream milk
+                      </span>
                     </label>
 
                     <label className="flex items-center gap-1">

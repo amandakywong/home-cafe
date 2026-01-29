@@ -69,7 +69,7 @@ const OrderStatusPage = () => {
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-8"
         >
-          <h1 className="text-4xl font-bold text-cafe-brown mb-2">Order Status</h1>
+          <h1 className="text-4xl font-dmserif font-bold text-cafe-brown mb-2">Order Status</h1>
           {orderId && (
             <p className="text-gray-600">Order ID: {orderId}</p>
           )}

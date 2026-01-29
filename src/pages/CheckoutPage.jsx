@@ -50,7 +50,7 @@ const CheckoutPage = () => {
         })),
         timestamp: new Date().toISOString(),
       };
-console.log('here', orderData)
+
       const result = await submitOrder(orderData);
       
       if (result.success) {
@@ -68,15 +68,15 @@ console.log('here', orderData)
   };
 
   return (
-    <div className="min-h-screen bg-cafe-cream py-8 px-4">
+    <div className="relative min-h-screen flex flex-col items-center justify-center px-4 bg-rabbit h-98 w-full bg-cover bg-center overflow-hidden">
       <div className="max-w-2xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           className="text-center mb-8"
         >
-          <h1 className="text-4xl font-bold text-cafe-brown mb-2">Send to kitchen!</h1>
-          <p className="text-gray-600">But first who are you...</p>
+          <h1 className="text-4xl font-dmserif text-cafe-brown mb-2">Send to kitchen!</h1>
+          <p className="text-white font-dmserif">But first who are you...</p>
         </motion.div>
 
         <form onSubmit={handleSubmit} className="space-y-6">

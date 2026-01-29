@@ -35,7 +35,7 @@ const MenuPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-cafe-cream py-8 px-4">
+    <div className="relative min-h-screen flex flex-col items-center justify-center px-4 bg-rabbit h-98 w-full bg-cover bg-center overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <MenuGrid items={menuItems} />
 
