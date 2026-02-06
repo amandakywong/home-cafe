@@ -14,7 +14,7 @@ const MenuPage = () => {
   const hasItems = selectedItems.length > 0;
 
   const missingMilk = selectedItems.some(
-    item => item.item.milk && !item.milk
+    (item) => item.item.milk && !item.milk,
   );
 
   useEffect(() => {
@@ -40,8 +40,8 @@ const MenuPage = () => {
         <MenuGrid items={menuItems} />
 
         {showMilkError && (
-          <div className="pt-5 pl-2">
-            <p className="text-red-600">
+          <div className="pt4 pl-4">
+            <p className="text-red-500 pt-8 text-xl ">
               Please select a milk option 🙂
             </p>
           </div>

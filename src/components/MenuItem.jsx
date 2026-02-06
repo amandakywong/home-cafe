@@ -116,7 +116,7 @@ const MenuItem = ({ item }) => {
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
-                className="mt-3 flex items-center gap-3"
+                className="mt-5 flex items-center gap-3"
                 onClick={(e) => e.stopPropagation()}
               >
                 <div className="flex items-center gap-3">

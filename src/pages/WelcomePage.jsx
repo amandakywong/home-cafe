@@ -8,25 +8,25 @@ const WelcomePage = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="relative min-h-screen flex flex-col items-center justify-center px-4 bg-rabbit h-98 w-full bg-cover bg-center overflow-hidden">
+    <div className="relative min-h-screen flex flex-col items-center px-4 bg-rabbit h-98 w-full bg-cover bg-center overflow-hidden">
       {/* Cloud overlay */}
       <div className="absolute top-0 left-0 w-full h-full bg-[url('/img/cloudlayer.png')] bg-repeat-x bg-contain animate-cloudPan z-10 pointer-events-none"></div>
       {/* Sparks */}
       <FireSparks
-        xOffset={90}
-        yOffset={260}
+        xOffset={87}
+        yOffset={250}
         count={50}
         size={4}
         color="bg-orange-500"
       />
       {/* Lamp glow */}
-      <LampGlow xOffset={360} yOffset={350} size={3} />
+      <LampGlow xOffset={290} yOffset={285} size={3} />
       {/* Main content */}
       <motion.div
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
-        className="relative z-20 text-center max-w-md w-full"
+        className="relative z-20 text-center max-w-md w-full mt-56"
       >
         <motion.h1
           initial={{ opacity: 0, scale: 0.9 }}

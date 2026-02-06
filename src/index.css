@@ -2,7 +2,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@import "tailwindcss";
+/* @import "tailwindcss"; */
 
 @theme {
   --font-DMserif: "DM Serif Display", serif;
